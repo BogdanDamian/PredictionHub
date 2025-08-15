@@ -1,0 +1,24 @@
+{
+    "app": {
+        "title": "PredictoHub",
+        "subtitle": "Conectează-te pentru a accesa pronosticurile tale",
+        "copyright": "Toate drepturile rezervate."
+    },
+    "auth": {
+        "username": "Utilizator",
+        "password": "Parolă",
+        "remember": "Ține-mă minte",
+        "forgot": "Ai uitat parola?",
+        "login": "Autentificare",
+        "noAccount": "Nu ai cont?",
+        "create": "Creează unul",
+        "errors": {
+            "userRequired": "Introduce utilizatorul.",
+            "passRequired": "Introduce parola."
+        }
+    },
+    "placeholders": {
+        "username": "utilizator",
+        "password": "••••••••"
+    }
+}
